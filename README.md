@@ -4,8 +4,6 @@
   <strong>Information Technology Student · Software Developer · AI Enthusiast</strong>
 </p>
 
-I build practical web and mobile applications, with interests in machine learning and systems design.
-
 <p align="center">
   <a href="https://valleriavn.github.io">Portfolio</a>
   ·
@@ -15,6 +13,11 @@ I build practical web and mobile applications, with interests in machine learnin
 </p>
 
 ---
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=valleriavn&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=valleriavn&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
+</p>
 
 ### Technologies
 
