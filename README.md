@@ -1,8 +1,17 @@
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=valleriavn&show_icons=true&theme=github_dark&hide_border=true&hide_title=true&custom_title=GitHub%20Activity" alt="GitHub activity">
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=valleriavn&layout=compact&theme=github_dark&hide_border=true&hide_title=true&custom_title=Top%20Languages" alt="Top languages">
-</p>
+<table>
+  <tr>
+    <th>GitHub Statistics</th>
+    <th>Most Used Languages</th>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api?username=valleriavn&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" alt="GitHub statistics">
+    </td>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=valleriavn&layout=compact&theme=github_dark&hide_border=true&hide_title=true" alt="Most used languages">
+    </td>
+  </tr>
+</table>
 
 ### Technologies
 
