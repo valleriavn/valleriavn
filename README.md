@@ -5,10 +5,10 @@
   </tr>
   <tr>
     <td>
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=valleriavn&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" alt="GitHub statistics">
+      <img src="./profile/stats.svg" alt="GitHub statistics">
     </td>
     <td>
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=valleriavn&layout=compact&theme=github_dark&hide_border=true&hide_title=true" alt="Most used languages">
+      <img src="./profile/top-langs.svg" alt="Most used languages">
     </td>
   </tr>
 </table>
