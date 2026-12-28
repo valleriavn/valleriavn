@@ -1,14 +1,14 @@
 <table>
   <tr>
     <th>GitHub Statistics</th>
-    <th>Most Used Languages</th>
+    <th>Languages by Repository</th>
   </tr>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=valleriavn&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" alt="GitHub statistics">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=valleriavn&theme=github_dark" alt="GitHub statistics">
     </td>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=valleriavn&layout=compact&theme=github_dark&hide_border=true&hide_title=true" alt="Most used languages">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=valleriavn&theme=github_dark" alt="Languages by repository">
     </td>
   </tr>
 </table>
